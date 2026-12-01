@@ -45,7 +45,7 @@ I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally 
 #### 🚀 Latest releases I've contributed to
 - [sooperset/mcp-atlassian v0.24.8](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.8) (1 week ago)
 - [zifter/clickhouse-migrations v0.16.3](https://github.com/zifter/clickhouse-migrations/releases/tag/v0.16.3) (2 weeks ago)
-- [b1ff/atlassian-dc-mcp v0.43.2](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.43.2) (4 weeks ago)
+- [b1ff/atlassian-dc-mcp v0.43.2](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.43.2) (1 month ago)
 
 #### 📚 Latest writing
 
