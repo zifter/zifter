@@ -33,17 +33,17 @@ I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally 
 #### 👷 Check out what I'm currently working on
 
 - [zifter/newsfeed](https://github.com/zifter/newsfeed) - Русскоязычная лента новостей для инженеров (today)
-- [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) - SQL-file schema migrations for ClickHouse: cluster-aware, both drivers, schema dump &amp; diff, opt-in Keeper lock, offline validate &#43; pre-commit hook. CLI, Python API, GitHub Action, Docker. (1 day ago)
+- [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) - SQL-file schema migrations for ClickHouse: cluster-aware, both drivers, schema dump &amp; diff, opt-in Keeper lock, offline validate &#43; pre-commit hook. CLI, Python API, GitHub Action, Docker. (2 days ago)
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (2 weeks ago)
 
 #### 🔨 My recent Pull Requests
 
-- [CHANGELOG: add the v0.16.4 entry](https://github.com/zifter/clickhouse-migrations/pull/131) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (1 day ago)
-- [Fix migration history checks and interrupted repair recovery](https://github.com/zifter/clickhouse-migrations/pull/130) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (1 day ago)
+- [CHANGELOG: add the v0.16.4 entry](https://github.com/zifter/clickhouse-migrations/pull/131) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (2 days ago)
+- [Fix migration history checks and interrupted repair recovery](https://github.com/zifter/clickhouse-migrations/pull/130) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (2 days ago)
 - [fix(ioreport): bound the sampling window by wall-clock time](https://github.com/metaspartan/mactop/pull/117) on [metaspartan/mactop](https://github.com/metaspartan/mactop) (1 week ago)
 
 #### 🚀 Latest releases I've contributed to
-- [zifter/clickhouse-migrations v0.16.4](https://github.com/zifter/clickhouse-migrations/releases/tag/v0.16.4) (1 day ago)
+- [zifter/clickhouse-migrations v0.16.4](https://github.com/zifter/clickhouse-migrations/releases/tag/v0.16.4) (2 days ago)
 - [sooperset/mcp-atlassian v0.24.8](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.8) (1 week ago)
 - [b1ff/atlassian-dc-mcp v0.43.2](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.43.2) (1 month ago)
 
