@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally from Minsk, Belarus.
+I'm Oleg, an engineer: I build games and bring AI into engineering. Technical Director at Strikerz (UFL), based in Cyprus 🇨🇾, originally from Minsk, Belarus.
 
 [![Telegram](https://img.shields.io/badge/Telegram-@zifter__coder-26A5E4?logo=telegram&logoColor=white)](https://t.me/zifter_coder)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk-67061543/)
-[![Blog](https://img.shields.io/badge/Blog-zifter.github.io-f2b632?logo=rss&logoColor=white)](https://zifter.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk/)
+[![Site](https://img.shields.io/badge/Site-zifter.dev-f2b632?logo=rss&logoColor=white)](https://zifter.dev/)
 [![Email](https://img.shields.io/badge/Email-zifter.ai%2Bgithub%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zifter.ai+github@gmail.com)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&count_private=true&theme=tokyonight&show_icons=true)
