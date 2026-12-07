@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-I'm Oleg, an engineer: I build games and bring AI into engineering. Technical Director at Strikerz (UFL), based in Cyprus 🇨🇾, originally from Minsk, Belarus.
+I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally from Minsk, Belarus.
 
 [![Telegram](https://img.shields.io/badge/Telegram-@zifter__coder-26A5E4?logo=telegram&logoColor=white)](https://t.me/zifter_coder)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk/)
-[![Site](https://img.shields.io/badge/Site-zifter.dev-f2b632?logo=rss&logoColor=white)](https://zifter.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk-67061543/)
+[![Blog](https://img.shields.io/badge/Blog-zifter.github.io-f2b632?logo=rss&logoColor=white)](https://zifter.github.io/)
 [![Email](https://img.shields.io/badge/Email-zifter.ai%2Bgithub%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zifter.ai+github@gmail.com)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&count_private=true&theme=tokyonight&show_icons=true)
@@ -33,14 +33,14 @@ I'm Oleg, an engineer: I build games and bring AI into engineering. Technical Di
 #### 👷 Check out what I'm currently working on
 
 - [zifter/newsfeed](https://github.com/zifter/newsfeed) - Русскоязычная лента новостей для инженеров (today)
-- [zifter/storybook-kit](https://github.com/zifter/storybook-kit) - From idea to illustrated story. (2 days ago)
+- [zifter/storybook-kit](https://github.com/zifter/storybook-kit) - From idea to illustrated story. (today)
 - [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) - SQL-file schema migrations for ClickHouse: cluster-aware, both drivers, schema dump &amp; diff, opt-in Keeper lock, offline validate &#43; pre-commit hook. CLI, Python API, GitHub Action, Docker. (5 days ago)
 
 #### 🔨 My recent Pull Requests
 
+- [World register, prompt composer and story-imagegen skill](https://github.com/zifter/storybook-kit/pull/1) on [zifter/storybook-kit](https://github.com/zifter/storybook-kit) (today)
 - [CHANGELOG: add the v0.16.4 entry](https://github.com/zifter/clickhouse-migrations/pull/131) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (5 days ago)
 - [Fix migration history checks and interrupted repair recovery](https://github.com/zifter/clickhouse-migrations/pull/130) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (5 days ago)
-- [fix(ioreport): bound the sampling window by wall-clock time](https://github.com/metaspartan/mactop/pull/117) on [metaspartan/mactop](https://github.com/metaspartan/mactop) (2 weeks ago)
 
 #### 🚀 Latest releases I've contributed to
 - [zifter/clickhouse-migrations v0.16.4](https://github.com/zifter/clickhouse-migrations/releases/tag/v0.16.4) (5 days ago)
