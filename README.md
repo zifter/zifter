@@ -33,17 +33,17 @@ I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally 
 #### 👷 Check out what I'm currently working on
 
 - [zifter/newsfeed](https://github.com/zifter/newsfeed) - Русскоязычная лента новостей для инженеров (today)
-- [zifter/dev-flow-sim](https://github.com/zifter/dev-flow-sim) - Симулятор потока разработки: где узкое место, если заменить людей ИИ-агентами (1 day ago)
-- [zifter/storybook-kit](https://github.com/zifter/storybook-kit) - From idea to illustrated story. (2 days ago)
+- [zifter/dev-flow-sim](https://github.com/zifter/dev-flow-sim) - Симулятор потока разработки: где узкое место, если заменить людей ИИ-агентами (2 days ago)
+- [zifter/storybook-kit](https://github.com/zifter/storybook-kit) - From idea to illustrated story. (3 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [World register, prompt composer and story-imagegen skill](https://github.com/zifter/storybook-kit/pull/1) on [zifter/storybook-kit](https://github.com/zifter/storybook-kit) (2 days ago)
+- [World register, prompt composer and story-imagegen skill](https://github.com/zifter/storybook-kit/pull/1) on [zifter/storybook-kit](https://github.com/zifter/storybook-kit) (3 days ago)
 - [CHANGELOG: add the v0.16.4 entry](https://github.com/zifter/clickhouse-migrations/pull/131) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (1 week ago)
 - [Fix migration history checks and interrupted repair recovery](https://github.com/zifter/clickhouse-migrations/pull/130) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (1 week ago)
 
 #### 🚀 Latest releases I've contributed to
-- [sooperset/mcp-atlassian v0.24.9](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.9) (today)
+- [sooperset/mcp-atlassian v0.24.10](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.10) (today)
 - [zifter/clickhouse-migrations v0.16.4](https://github.com/zifter/clickhouse-migrations/releases/tag/v0.16.4) (1 week ago)
 - [b1ff/atlassian-dc-mcp v0.43.2](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.43.2) (1 month ago)
 
