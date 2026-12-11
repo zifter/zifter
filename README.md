@@ -32,18 +32,18 @@ I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally 
 
 #### 👷 Check out what I'm currently working on
 
+- [zifter/poke](https://github.com/zifter/poke) - Offline Pokémon TCG collection tracker: PWA with prices, set progress, living dex and on-device card photo recognition. Unofficial fan project. (today)
 - [zifter/newsfeed](https://github.com/zifter/newsfeed) - Русскоязычная лента новостей для инженеров (today)
-- [zifter/dev-flow-sim](https://github.com/zifter/dev-flow-sim) - Симулятор потока разработки: где узкое место, если заменить людей ИИ-агентами (2 days ago)
-- [zifter/storybook-kit](https://github.com/zifter/storybook-kit) - From idea to illustrated story. (3 days ago)
+- [zifter/dev-flow-sim](https://github.com/zifter/dev-flow-sim) - Симулятор потока разработки: где узкое место, если заменить людей ИИ-агентами (3 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [World register, prompt composer and story-imagegen skill](https://github.com/zifter/storybook-kit/pull/1) on [zifter/storybook-kit](https://github.com/zifter/storybook-kit) (3 days ago)
-- [CHANGELOG: add the v0.16.4 entry](https://github.com/zifter/clickhouse-migrations/pull/131) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (1 week ago)
-- [Fix migration history checks and interrupted repair recovery](https://github.com/zifter/clickhouse-migrations/pull/130) on [zifter/clickhouse-migrations](https://github.com/zifter/clickhouse-migrations) (1 week ago)
+- [i18n: German, French, Italian, Spanish, Polish, Greek and Brazilian Portuguese UI](https://github.com/zifter/poke/pull/15) on [zifter/poke](https://github.com/zifter/poke) (today)
+- [Master sets: card finishes (Poké Ball, Master Ball, stamps) with their own prices](https://github.com/zifter/poke/pull/14) on [zifter/poke](https://github.com/zifter/poke) (today)
+- [Display currency: GBP, PLN, RUB, USD via daily central bank rates](https://github.com/zifter/poke/pull/13) on [zifter/poke](https://github.com/zifter/poke) (today)
 
 #### 🚀 Latest releases I've contributed to
-- [sooperset/mcp-atlassian v0.24.10](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.10) (today)
+- [sooperset/mcp-atlassian v0.24.10](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.10) (1 day ago)
 - [zifter/clickhouse-migrations v0.16.4](https://github.com/zifter/clickhouse-migrations/releases/tag/v0.16.4) (1 week ago)
 - [b1ff/atlassian-dc-mcp v0.43.2](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.43.2) (1 month ago)
 
