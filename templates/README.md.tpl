@@ -1,13 +1,11 @@
 ### Hi there 👋
 
-I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally from Minsk, Belarus.
+I'm Oleg! I'm a Software Developer.
 
-[![Telegram](https://img.shields.io/badge/Telegram-@zifter__coder-26A5E4?logo=telegram&logoColor=white)](https://t.me/zifter_coder)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk-67061543/)
 [![Blog](https://img.shields.io/badge/Blog-zifter.github.io-f2b632?logo=rss&logoColor=white)](https://zifter.github.io/)
-[![Email](https://img.shields.io/badge/Email-zifter.ai%2Bgithub%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zifter.ai+github@gmail.com)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&count_private=true&theme=tokyonight&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&theme=tokyonight&show_icons=true)
 
 #### 🛠️ Tech stack
 
@@ -31,44 +29,22 @@ I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally 
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
-{{range recentContributions 3}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .OccurredAt}})
-{{- end}}
+{{ recent_contributions }}
 
 #### 🔨 My recent Pull Requests
-{{range recentPullRequests 3}}
-- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}}) ({{humanize .CreatedAt}})
-{{- end}}
+{{ recent_pull_requests }}
 
 #### 🚀 Latest releases I've contributed to
-
-{{- range recentReleases 3 }}
-- [{{ .Name }} {{ .LastRelease.TagName }}]({{ .LastRelease.URL }}) ({{ humanize .LastRelease.PublishedAt }})
-{{- end }}
+{{ recent_releases }}
 
 #### 📚 Latest writing
 
 🇷🇺 Blog:
-{{- range rss "https://zifter.github.io/feed.xml" 3 }}
-- [{{ .Title }}]({{ .URL }}) ({{ humanize .PublishedAt }})
-{{- end }}
+{{ rss https://zifter.github.io/feed.xml }}
 
 🌍 Medium:
-{{- range rss "https://medium.com/feed/@zifter" 3 }}
-- [{{ .Title }}]({{ .URL }}) ({{ humanize .PublishedAt }})
-{{- end }}
-
-{{- if sponsors 3 -}}
-
-#### ❤️ Sponsors
-
-{{- range sponsors 3 }}
-- [{{ .User.Name }}]({{ .User.URL }}) ({{ humanize .CreatedAt }})
-{{- end }}
-
-Many thanks everyone! 🙏
-{{- end }}
-
+{{ rss https://medium.com/feed/@zifter }}
+{{ sponsors }}
 #### 💬 Feedback
 
 Say Hello, I don't bite!
