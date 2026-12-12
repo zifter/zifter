@@ -5,7 +5,7 @@ I'm Oleg! I'm a Software Developer.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk-67061543/)
 [![Blog](https://img.shields.io/badge/Blog-zifter.github.io-f2b632?logo=rss&logoColor=white)](https://zifter.github.io/)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&count_private=true&theme=tokyonight&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&theme=tokyonight&show_icons=true)
 
 #### 🛠️ Tech stack
 
