@@ -2,29 +2,37 @@ name: Update README
 
 on:
   push:
+    branches: [main]
+  pull_request:
   schedule:
     - cron: "0 0 * * *"
+  workflow_dispatch:
+
+# The built-in token is scoped to this repository: it can read public data
+# from other repositories but nothing private, and it can push only here.
+permissions:
+  contents: write
 
 jobs:
-  markscribe:
+  readme:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@v4
 
-      - uses: muesli/readme-scribe@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.MARKSCRIBE_GITHUB_TOKEN }}
-        with:
-          template: "templates/README.md.tpl"
-          writeTo: "README.md"
-
-      - uses: stefanzweifel/git-auto-commit-action@v4
+      - name: Render README from public data only
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_readme.py templates/README.md.tpl README.md
+
+      - name: Show the rendered diff
+        run: git diff --stat && git diff
+
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           commit_message: Update generated README
-          branch: main
-          commit_user_name: readme-scribe 🤖
-          commit_user_email: actions@github.com
-          commit_author: readme-scribe 🤖 <actions@github.com>
+          file_pattern: README.md
+          commit_user_name: github-actions[bot]
+          commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>

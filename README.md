@@ -1,11 +1,9 @@
 ### Hi there 👋
 
-I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally from Minsk, Belarus.
+I'm Oleg! I'm a Software Developer.
 
-[![Telegram](https://img.shields.io/badge/Telegram-@zifter__coder-26A5E4?logo=telegram&logoColor=white)](https://t.me/zifter_coder)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk-67061543/)
 [![Blog](https://img.shields.io/badge/Blog-zifter.github.io-f2b632?logo=rss&logoColor=white)](https://zifter.github.io/)
-[![Email](https://img.shields.io/badge/Email-zifter.ai%2Bgithub%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zifter.ai+github@gmail.com)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&count_private=true&theme=tokyonight&show_icons=true)
 
@@ -31,19 +29,17 @@ I'm Oleg! I'm a Software Developer based in Paphos, Cyprus 🇨🇾, originally 
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
-
 - [zifter/poke](https://github.com/zifter/poke) - Offline Pokémon TCG collection tracker: PWA with prices, set progress, living dex and on-device card photo recognition. Unofficial fan project. (today)
-- [zifter/newsfeed](https://github.com/zifter/newsfeed) - Русскоязычная лента новостей для инженеров (today)
-- [zifter/dev-flow-sim](https://github.com/zifter/dev-flow-sim) - Симулятор потока разработки: где узкое место, если заменить людей ИИ-агентами (3 days ago)
+- [zifter/storybook-kit](https://github.com/zifter/storybook-kit) - From idea to illustrated story. (today)
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (2 days ago)
 
 #### 🔨 My recent Pull Requests
-
-- [i18n: German, French, Italian, Spanish, Polish, Greek and Brazilian Portuguese UI](https://github.com/zifter/poke/pull/15) on [zifter/poke](https://github.com/zifter/poke) (today)
-- [Master sets: card finishes (Poké Ball, Master Ball, stamps) with their own prices](https://github.com/zifter/poke/pull/14) on [zifter/poke](https://github.com/zifter/poke) (today)
-- [Display currency: GBP, PLN, RUB, USD via daily central bank rates](https://github.com/zifter/poke/pull/13) on [zifter/poke](https://github.com/zifter/poke) (today)
+- [Archive OpenSpec changes for catalog metadata and external-assets edition](https://github.com/zifter/storybook-kit/pull/3) on [zifter/storybook-kit](https://github.com/zifter/storybook-kit) (today)
+- [Catalog metadata and external-assets edition for Libra (OpenSpec)](https://github.com/zifter/storybook-kit/pull/2) on [zifter/storybook-kit](https://github.com/zifter/storybook-kit) (today)
+- [Check that developer-facing text stays English](https://github.com/zifter/poke/pull/39) on [zifter/poke](https://github.com/zifter/poke) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
-- [sooperset/mcp-atlassian v0.24.10](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.10) (1 day ago)
+- [sooperset/mcp-atlassian v0.24.10](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.10) (2 days ago)
 - [zifter/clickhouse-migrations v0.16.4](https://github.com/zifter/clickhouse-migrations/releases/tag/v0.16.4) (1 week ago)
 - [b1ff/atlassian-dc-mcp v0.43.2](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.43.2) (1 month ago)
 
