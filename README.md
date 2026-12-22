@@ -3,7 +3,7 @@
 I'm Oleg! I'm a Software Developer.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk-67061543/)
-[![Blog](https://img.shields.io/badge/Blog-zifter.github.io-f2b632?logo=rss&logoColor=white)](https://zifter.github.io/)
+[![Website](https://img.shields.io/badge/Website-zifter.dev-f2b632?logo=rss&logoColor=white)](https://zifter.dev/)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&theme=tokyonight&show_icons=true)
 
@@ -29,14 +29,14 @@ I'm Oleg! I'm a Software Developer.
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
+- [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) - Browser 3D multiplayer hide-and-seek for an evening with friends (today)
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (1 day ago)
 - [b1ff/atlassian-dc-mcp](https://github.com/b1ff/atlassian-dc-mcp) - MCP servers for the Atlassian products (Bitbucket, Confluence, JIRA) of the Data Center version (1 day ago)
-- [zifter/lang-bench](https://github.com/zifter/lang-bench) - Rattle vs C++, Rust, Go and Python: the same algorithms, idiomatic code side by side, checked against references, timed on GCP x86, and written again by Claude Code (1 day ago)
 
 #### 🔨 My recent Pull Requests
-- [07-inflate as a claim check only; summaries on the six compared algorithms](https://github.com/zifter/lang-bench/pull/4) on [zifter/lang-bench](https://github.com/zifter/lang-bench) (1 day ago)
-- [Place the Квартира kit in the game (furniture GLBs instead of placeholder boxes)](https://github.com/zifter/hide-n-seek/pull/43) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (1 day ago)
-- [Deploy guard: allow the Babylon.js build to ship (rebuild-on-babylon 7.3, needs owner approval)](https://github.com/zifter/hide-n-seek/pull/42) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (2 days ago)
+- [Furnish Квартира in Blender and dress the hallway](https://github.com/zifter/hide-n-seek/pull/49) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
+- [Light the flat: room HDRI, soft stable shadows, sun through the windows](https://github.com/zifter/hide-n-seek/pull/48) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
+- [Квартира · recess doorway panels and bake the Blender room shell](https://github.com/zifter/hide-n-seek/pull/47) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
 
 #### 🚀 Latest releases I've contributed to
 - [b1ff/atlassian-dc-mcp v0.47.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.47.0) (1 day ago)
@@ -46,9 +46,9 @@ I'm Oleg! I'm a Software Developer.
 #### 📚 Latest writing
 
 🇷🇺 Blog:
-- [Масштабирование деплойментов с помощью prometheus и keda](https://zifter.github.io/devops/2022/02/20/k8s-keda-autoscaling-example.html) (4 years ago)
-- [Заметки об никнеймах игроков](https://zifter.github.io/offtopic/gamedev/2021/12/10/nicknames-in-games.html) (5 years ago)
-- [Автоматизация проверки срока истечения регистрации домена в kubernetes с использованием prometheus](https://zifter.github.io/devops/2021/09/12/domain-expiration-prometheus-exporter.html) (5 years ago)
+- [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (2 days ago)
+- [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (5 days ago)
+- [Poke Collection: скан карт и цены без интернета](https://zifter.dev/ru/posts/poke-collection-launch/) (1 week ago)
 
 🌍 Medium:
 - [I Built a Card Scanner That Works in Airplane Mode](https://medium.com/@zifter/i-built-a-card-scanner-that-works-in-airplane-mode-b8b8953b3b37?source=rss-766601af1f16------2) (1 week ago)
