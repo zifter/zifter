@@ -3,7 +3,7 @@
 I'm Oleg! I'm a Software Developer.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleh%20Strakachuk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleh-strakachuk-67061543/)
-[![Blog](https://img.shields.io/badge/Blog-zifter.github.io-f2b632?logo=rss&logoColor=white)](https://zifter.github.io/)
+[![Website](https://img.shields.io/badge/Website-zifter.dev-f2b632?logo=rss&logoColor=white)](https://zifter.dev/)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zifter&theme=tokyonight&show_icons=true)
 
@@ -40,7 +40,7 @@ I'm Oleg! I'm a Software Developer.
 #### 📚 Latest writing
 
 🇷🇺 Blog:
-{{ rss https://zifter.github.io/feed.xml }}
+{{ rss https://zifter.dev/ru/rss.xml }}
 
 🌍 Medium:
 {{ rss https://medium.com/feed/@zifter }}
