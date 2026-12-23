@@ -29,30 +29,30 @@ I'm Oleg! I'm a Software Developer.
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
+- [zifter/realt](https://github.com/zifter/realt) - Монитор и аналитика жилья на Кипре: Пафос и Лимассол (today)
 - [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) - Browser 3D multiplayer hide-and-seek for an evening with friends (today)
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (1 day ago)
-- [b1ff/atlassian-dc-mcp](https://github.com/b1ff/atlassian-dc-mcp) - MCP servers for the Atlassian products (Bitbucket, Confluence, JIRA) of the Data Center version (1 day ago)
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (2 days ago)
 
 #### 🔨 My recent Pull Requests
-- [Furnish Квартира in Blender and dress the hallway](https://github.com/zifter/hide-n-seek/pull/49) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
-- [Light the flat: room HDRI, soft stable shadows, sun through the windows](https://github.com/zifter/hide-n-seek/pull/48) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
-- [Квартира · recess doorway panels and bake the Blender room shell](https://github.com/zifter/hide-n-seek/pull/47) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
+- [Balcony and long-chute: fairer for the cat](https://github.com/zifter/hide-n-seek/pull/101) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
+- [Bot cat fits its level to the room and the map](https://github.com/zifter/hide-n-seek/pull/100) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
+- [A home for the mice at every hole where they bring the cheese](https://github.com/zifter/hide-n-seek/pull/99) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
 
 #### 🚀 Latest releases I've contributed to
-- [b1ff/atlassian-dc-mcp v0.47.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.47.0) (1 day ago)
-- [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (2 days ago)
-- [metaspartan/mactop v2.1.8](https://github.com/metaspartan/mactop/releases/tag/v2.1.8) (4 days ago)
+- [b1ff/atlassian-dc-mcp v0.47.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.47.0) (2 days ago)
+- [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (3 days ago)
+- [metaspartan/mactop v2.1.8](https://github.com/metaspartan/mactop/releases/tag/v2.1.8) (5 days ago)
 
 #### 📚 Latest writing
 
 🇷🇺 Blog:
-- [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (2 days ago)
-- [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (5 days ago)
+- [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (3 days ago)
+- [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (6 days ago)
 - [Poke Collection: скан карт и цены без интернета](https://zifter.dev/ru/posts/poke-collection-launch/) (1 week ago)
 
 🌍 Medium:
 - [I Built a Card Scanner That Works in Airplane Mode](https://medium.com/@zifter/i-built-a-card-scanner-that-works-in-airplane-mode-b8b8953b3b37?source=rss-766601af1f16------2) (1 week ago)
-- [ClickHouse Migrations in Production, Part 2: What’s New in 0.14](https://medium.com/@zifter/clickhouse-migrations-in-production-part-2-locks-schema-diff-and-the-questions-users-actually-203f55f10bae?source=rss-766601af1f16------2) (2 months ago)
+- [ClickHouse Migrations in Production, Part 2: What’s New in 0.14](https://medium.com/@zifter/clickhouse-migrations-in-production-part-2-locks-schema-diff-and-the-questions-users-actually-203f55f10bae?source=rss-766601af1f16------2) (3 months ago)
 - [Managing ClickHouse Migrations in Production: Cluster Support and Multi-Statement Files](https://medium.com/@zifter/managing-clickhouse-migrations-in-production-cluster-support-and-multi-statement-files-07d46c1de275?source=rss-766601af1f16------2) (8 months ago)
 
 #### 💬 Feedback
