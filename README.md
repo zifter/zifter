@@ -29,25 +29,25 @@ I'm Oleg! I'm a Software Developer.
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
-- [zifter/realt](https://github.com/zifter/realt) - Монитор и аналитика жилья на Кипре: Пафос и Лимассол (today)
 - [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) - Browser 3D multiplayer hide-and-seek for an evening with friends (today)
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (2 days ago)
+- [zifter/realt](https://github.com/zifter/realt) - Монитор и аналитика жилья на Кипре: Пафос и Лимассол (1 day ago)
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (1 day ago)
 
 #### 🔨 My recent Pull Requests
-- [Balcony and long-chute: fairer for the cat](https://github.com/zifter/hide-n-seek/pull/101) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
-- [Bot cat fits its level to the room and the map](https://github.com/zifter/hide-n-seek/pull/100) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
-- [A home for the mice at every hole where they bring the cheese](https://github.com/zifter/hide-n-seek/pull/99) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
+- [Infection, step 1: several cats in the rules and on the server (off)](https://github.com/zifter/hide-n-seek/pull/142) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (today)
+- [The cage and the net gun go live: balance, hints and fewer draw calls](https://github.com/zifter/hide-n-seek/pull/141) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (1 day ago)
+- [The cage: a friend lets caught mice out (off)](https://github.com/zifter/hide-n-seek/pull/140) on [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
-- [b1ff/atlassian-dc-mcp v0.47.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.47.0) (2 days ago)
-- [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (3 days ago)
-- [metaspartan/mactop v2.1.8](https://github.com/metaspartan/mactop/releases/tag/v2.1.8) (5 days ago)
+- [sooperset/mcp-atlassian v0.24.11](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.11) (1 day ago)
+- [b1ff/atlassian-dc-mcp v0.47.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.47.0) (3 days ago)
+- [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (4 days ago)
 
 #### 📚 Latest writing
 
 🇷🇺 Blog:
-- [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (3 days ago)
-- [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (6 days ago)
+- [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (4 days ago)
+- [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (1 week ago)
 - [Poke Collection: скан карт и цены без интернета](https://zifter.dev/ru/posts/poke-collection-launch/) (1 week ago)
 
 🌍 Medium:
