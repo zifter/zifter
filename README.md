@@ -29,24 +29,24 @@ I'm Oleg! I'm a Software Developer.
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
-- [zifter/hepi](https://github.com/zifter/hepi) - Finding and restoring broken cuneiform tablets with AI agents (today)
-- [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) - Browser 3D multiplayer hide-and-seek for an evening with friends (1 day ago)
-- [zifter/poke](https://github.com/zifter/poke) - Scan, price and track your trading card collection offline. Installable PWA with on-device card recognition, binders, Dex and QR sharing. Unofficial fan project. (1 day ago)
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (today)
+- [zifter/hepi](https://github.com/zifter/hepi) - Finding and restoring broken cuneiform tablets with AI agents (1 day ago)
+- [b1ff/atlassian-dc-mcp](https://github.com/b1ff/atlassian-dc-mcp) - MCP servers for the Atlassian products (Bitbucket, Confluence, JIRA) of the Data Center version (1 day ago)
 
 #### 🔨 My recent Pull Requests
-- [Nine entries run from open data; a search trained on Babylonian tried on Hittite](https://github.com/zifter/hepi/pull/6) on [zifter/hepi](https://github.com/zifter/hepi) (today)
-- [First results of tracks 2 and 3: filling gaps, naming the text; fibres of the stylus](https://github.com/zifter/hepi/pull/5) on [zifter/hepi](https://github.com/zifter/hepi) (today)
-- [Verdicts follow their rules: five changed, two rules corrected](https://github.com/zifter/hepi/pull/4) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
+- [A page for every hypothesis, with audited descriptions](https://github.com/zifter/hepi/pull/13) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
+- [Remove the closed table LOG.md](https://github.com/zifter/hepi/pull/12) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
+- [Every new hypothesis passes a critic, a code reviewer and a verifier](https://github.com/zifter/hepi/pull/11) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
-- [sooperset/mcp-atlassian v0.24.11](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.11) (2 days ago)
-- [b1ff/atlassian-dc-mcp v0.47.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.47.0) (4 days ago)
-- [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (5 days ago)
+- [b1ff/atlassian-dc-mcp v0.48.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.48.0) (1 day ago)
+- [sooperset/mcp-atlassian v0.24.11](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.11) (3 days ago)
+- [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (6 days ago)
 
 #### 📚 Latest writing
 
 🇷🇺 Blog:
-- [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (5 days ago)
+- [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (6 days ago)
 - [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (1 week ago)
 - [Poke Collection: скан карт и цены без интернета](https://zifter.dev/ru/posts/poke-collection-launch/) (1 week ago)
 
