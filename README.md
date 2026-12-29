@@ -29,26 +29,26 @@ I'm Oleg! I'm a Software Developer.
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
-- [zifter/hepi](https://github.com/zifter/hepi) - Finding and restoring broken cuneiform tablets with AI agents (today)
 - [zifter/poke](https://github.com/zifter/poke) - Scan, price and track your trading card collection offline. Installable PWA with on-device card recognition, binders, Dex and QR sharing. Unofficial fan project. (1 day ago)
-- [zifter/lang-bench](https://github.com/zifter/lang-bench) - Rattle vs C++, Rust, Go and Python: the same algorithms, idiomatic code side by side, checked against references, timed on GCP x86, and written again by Claude Code (1 day ago)
+- [zifter/hepi](https://github.com/zifter/hepi) - Finding and restoring broken cuneiform tablets with AI agents (1 day ago)
+- [zifter/lang-bench](https://github.com/zifter/lang-bench) - Rattle vs C++, Rust, Go and Python: the same algorithms, idiomatic code side by side, checked against references, timed on GCP x86, and written again by Claude Code (2 days ago)
 
 #### 🔨 My recent Pull Requests
-- [Three conclusions say only what was tested (T8, C4, I1)](https://github.com/zifter/hepi/pull/30) on [zifter/hepi](https://github.com/zifter/hepi) (today)
-- [Plain pages: every hypothesis readable without the field](https://github.com/zifter/hepi/pull/29) on [zifter/hepi](https://github.com/zifter/hepi) (today)
-- [CSV import: one total, one button](https://github.com/zifter/poke/pull/90) on [zifter/poke](https://github.com/zifter/poke) (1 day ago)
+- [Prices for the two Classic Collection sets: match renumbered cards by name](https://github.com/zifter/poke/pull/91) on [zifter/poke](https://github.com/zifter/poke) (1 day ago)
+- [T14: publish two later runs of the judge](https://github.com/zifter/hepi/pull/31) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
+- [Three conclusions say only what was tested (T8, C4, I1)](https://github.com/zifter/hepi/pull/30) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
-- [sooperset/mcp-atlassian v0.25.2](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.25.2) (1 day ago)
-- [b1ff/atlassian-dc-mcp v0.49.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.49.0) (2 days ago)
+- [sooperset/mcp-atlassian v0.25.2](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.25.2) (2 days ago)
+- [b1ff/atlassian-dc-mcp v0.49.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.49.0) (3 days ago)
 - [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (1 week ago)
 
 #### 📚 Latest writing
 
 🇷🇺 Blog:
+- [Зачем нам новые языки и чем плохи старые?](https://zifter.dev/ru/posts/why-new-languages/) (1 day ago)
 - [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (1 week ago)
 - [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (1 week ago)
-- [Poke Collection: скан карт и цены без интернета](https://zifter.dev/ru/posts/poke-collection-launch/) (2 weeks ago)
 
 🌍 Medium:
 - [I Built a Card Scanner That Works in Airplane Mode](https://medium.com/@zifter/i-built-a-card-scanner-that-works-in-airplane-mode-b8b8953b3b37?source=rss-766601af1f16------2) (2 weeks ago)
