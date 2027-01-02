@@ -29,24 +29,24 @@ I'm Oleg! I'm a Software Developer.
 [![license](https://img.shields.io/github/license/zifter/clickhouse-migrations.svg)](https://github.com/zifter/clickhouse-migrations/blob/main/LICENSE)
 
 #### 👷 Check out what I'm currently working on
-- [zifter/hepi](https://github.com/zifter/hepi) - Finding and restoring broken cuneiform tablets with AI agents (1 day ago)
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (1 day ago)
-- [zifter/realt](https://github.com/zifter/realt) - Монитор и аналитика жилья на Кипре: Пафос и Лимассол (3 days ago)
+- [zifter/hepi](https://github.com/zifter/hepi) - Finding and restoring broken cuneiform tablets with AI agents (today)
+- [zifter/hide-n-seek](https://github.com/zifter/hide-n-seek) - Browser 3D multiplayer hide-and-seek for an evening with friends (1 day ago)
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (2 days ago)
 
 #### 🔨 My recent Pull Requests
-- [A lighter and warmer look, dark theme by a button](https://github.com/zifter/hepi/pull/36) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
-- [Home page: drawings of the candidate pairs](https://github.com/zifter/hepi/pull/35) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
-- [Drawings of the four candidate pairs](https://github.com/zifter/hepi/pull/34) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
+- [Hittite headings: every piece gets its own name; T13, K6 and T14 recounted, verdicts stay](https://github.com/zifter/hepi/pull/41) on [zifter/hepi](https://github.com/zifter/hepi) (today)
+- [Sources page: a map, drawings, and where the tablets of each source were found](https://github.com/zifter/hepi/pull/40) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
+- [Sources page: number of clay tablets in the British Museum](https://github.com/zifter/hepi/pull/39) on [zifter/hepi](https://github.com/zifter/hepi) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
-- [sooperset/mcp-atlassian v0.25.2](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.25.2) (5 days ago)
-- [b1ff/atlassian-dc-mcp v0.49.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.49.0) (6 days ago)
+- [sooperset/mcp-atlassian v0.25.2](https://github.com/sooperset/mcp-atlassian/releases/tag/v0.25.2) (6 days ago)
+- [b1ff/atlassian-dc-mcp v0.49.0](https://github.com/b1ff/atlassian-dc-mcp/releases/tag/v0.49.0) (1 week ago)
 - [zifter/storybook-kit v0.12.0](https://github.com/zifter/storybook-kit/releases/tag/v0.12.0) (1 week ago)
 
 #### 📚 Latest writing
 
 🇷🇺 Blog:
-- [Зачем нам новые языки и чем плохи старые?](https://zifter.dev/ru/posts/why-new-languages/) (4 days ago)
+- [Зачем нам новые языки и чем плохи старые?](https://zifter.dev/ru/posts/why-new-languages/) (5 days ago)
 - [Rattle против C++, Rust, Go и Python: шесть алгоритмов бок о бок](https://zifter.dev/ru/posts/lang-bench/) (1 week ago)
 - [Пожалуйста, не делайте MCP-сервер (пока)](https://zifter.dev/ru/posts/please-dont-build-mcp/) (2 weeks ago)
 
